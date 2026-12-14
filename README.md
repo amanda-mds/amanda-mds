@@ -2,16 +2,18 @@
 
 ## Sobre mim
 
-Sou formada em Análise e Desenvolvimento de Sistemas e trabalho com desenvolvimento back-end, principalmente em Java com Spring Boot. Também uso Python e SQL nos meus projetos, inclusive em projetos de dados.
+Sou formada em Análise e Desenvolvimento de Sistemas e gosto de construir soluções que funcionam sozinhas: sistemas que buscam dados, processam, guardam e entregam a informação pronta pra quem precisa.
 
-Gosto de entender como um sistema funciona por dentro: as regras de negócio, o fluxo das informações e como os dados são guardados no banco. Atualmente estou aprofundando Spring Boot e a construção de APIs REST, sem deixar de lado o Python e a parte de dados.
+Desenvolvo com Java e Spring Boot (APIs REST) e com Python para automação. Trabalho com bancos relacionais (PostgreSQL e MySQL), da modelagem às consultas, e uso Power BI para transformar os resultados em painéis.
+
+Nos meus projetos, cuido do que faz diferença em produção: código organizado, testes automatizados, tratamento de falhas, credenciais fora do código e automação com GitHub Actions.
 
 ## Tecnologias e ferramentas
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -23,9 +25,11 @@ Gosto de entender como um sistema funciona por dentro: as regras de negócio, o 
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ## Atualmente
-- Aprofundando Spring Boot e a construção de APIs REST.
-- Estudando Python e SQL aplicados a dados.
-- Aprimorando boas práticas de organização, legibilidade e documentação de código.
+
+- Construindo APIs REST com Spring Boot e evoluindo em testes automatizados
+- Automatizando processos com Python e GitHub Actions
+- Praticando modelagem e otimização de consultas em PostgreSQL
+- Aprimorando organização, legibilidade e documentação de código
 
 ## Contato
 
